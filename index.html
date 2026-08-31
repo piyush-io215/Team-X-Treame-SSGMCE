@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Team X-Treme — SSGMCE Go-Kart Racing</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Orbitron:wght@600;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="progress-bar" id="progressBar"></div>
+
+<video id="scene-video" muted playsinline preload="auto">
+  <source src="scene.mp4" type="video/mp4">
+</video>
+<div class="vignette"></div>
+
+<nav>
+  <div class="brand">TEAM <span>X-TREME</span></div>
+  <ul class="nav-links">
+    <li><a href="#panel-about">About</a></li>
+    <li><a href="#panel-departments">Team</a></li>
+    <li><a href="#panel-race">The Kart</a></li>
+    <li><a href="#panel-contact">Follow</a></li>
+  </ul>
+</nav>
+
+<div class="hud">
+
+  <!-- 1. HERO — in the clouds -->
+  <section class="panel center" id="panel-hero" data-panel>
+    <div class="panel-inner" data-float="0.6">
+      <div class="glass">
+        <div class="eyebrow">SHRI SANT GAJANAN MAHARAJ COLLEGE OF ENGINEERING · SHEGAON</div>
+        <h1 class="hero-title">TEAM <span class="glow">X-TREME</span></h1>
+        <p class="hero-sub">Above the campus, an electric go-kart is waiting on the line. Scroll down through the clouds to meet the team building it.</p>
+      </div>
+    </div>
+    <div class="scroll-hint"><span>SCROLL</span><div class="line"></div></div>
+  </section>
+
+  <!-- 2. DESCENT / ABOUT -->
+  <section class="panel left" id="panel-about" data-panel>
+    <div class="panel-inner" data-float="1">
+      <div class="glass">
+        <div class="eyebrow">WHO WE ARE</div>
+        <h2 class="section-title">Students who build<br><span class="accent">what they race.</span></h2>
+        <p class="body-text">Team X-Treme is an undergraduate student group from the Mechanical, Electrical and Electronics departments of SSGMCE, Shegaon. Every kart on this track is designed, fabricated and tuned by the team itself — chassis, drivetrain, wiring and controls — from a blank sheet to race day.</p>
+        <div class="tag-row">
+          <span class="tag">Mechanical Dept.</span>
+          <span class="tag">Electrical Dept.</span>
+          <span class="tag">Electronics Dept.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. TRACK REVEAL -->
+  <section class="panel right" id="panel-track" data-panel>
+    <div class="panel-inner" data-float="1.3">
+      <div class="glass">
+        <div class="eyebrow">ON THE GRID</div>
+        <h2 class="section-title">Built electric,<br><span class="accent">built for the line.</span></h2>
+        <p class="body-text">The kart runs on a fully electric powertrain designed in-house — from battery pack and motor controller to the chassis it's bolted into. Every part is a decision the team made, tested and defended.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. RACE / DEPARTMENTS -->
+  <section class="panel left" id="panel-departments" data-panel>
+    <div class="panel-inner" style="max-width:800px;" data-float="0.8">
+      <div class="glass">
+        <div class="eyebrow">HOW THE TEAM IS BUILT</div>
+        <h2 class="section-title">Three departments,<br><span class="accent">one kart.</span></h2>
+        <div class="dept-grid">
+          <div class="dept-card">
+            <div class="dept-num">MECH</div>
+            <div class="dept-name">Mechanical</div>
+            <div class="dept-desc">Chassis design, suspension geometry, braking and the physical build of the kart.</div>
+          </div>
+          <div class="dept-card">
+            <div class="dept-num">ELEC</div>
+            <div class="dept-name">Electrical</div>
+            <div class="dept-desc">Battery pack, motor selection, power delivery and the drivetrain that puts it to the track.</div>
+          </div>
+          <div class="dept-card">
+            <div class="dept-num">ECE</div>
+            <div class="dept-name">Electronics</div>
+            <div class="dept-desc">Motor controllers, telemetry, wiring looms and the systems that keep the kart driveable.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. RACE MOMENT -->
+  <section class="panel center" id="panel-race" data-panel>
+    <div class="panel-inner" data-float="1.1">
+      <div class="glass">
+        <div class="eyebrow">RACE DAY</div>
+        <h2 class="section-title">Full throttle.</h2>
+        <p class="hero-sub">From CAD file to checkered flag — this is where a year of late nights in the workshop gets tested against the clock.</p>
+        <div class="stat-row" style="justify-content:center;">
+          <div class="stat"><div class="stat-num">100%</div><div class="stat-label">STUDENT DESIGNED</div></div>
+          <div class="stat"><div class="stat-num">EV</div><div class="stat-label">ELECTRIC POWERTRAIN</div></div>
+          <div class="stat"><div class="stat-num">3</div><div class="stat-label">DEPARTMENTS, ONE TEAM</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. JOIN / CONTACT -->
+  <section class="panel center" id="panel-contact" data-panel>
+    <div class="panel-inner" data-float="0.5">
+      <div class="glass">
+        <div class="eyebrow">JOIN THE GRID</div>
+        <h2 class="cta-final">RIDE WITH<br><span class="accent" style="color:var(--ember-2);">X-TREME</span></h2>
+        <p class="hero-sub">Follow the build, the testing, and the races — or reach out if you want to join the next season's team.</p>
+        <div class="social-row">
+          <a class="social-link" href="https://www.instagram.com/team_xtreme_ssgmce/" target="_blank" rel="noopener">Instagram</a>
+          <a class="social-link" href="https://www.facebook.com/teamxtremessgmce/" target="_blank" rel="noopener">Facebook</a>
+          <a class="social-link" href="https://www.youtube.com/channel/UCuCVZa4_juUcsBLx1g9DtVA" target="_blank" rel="noopener">YouTube</a>
+          <a class="social-link ghost" href="https://blogssgmce.in/" target="_blank" rel="noopener">Team Blog</a>
+          <a class="social-link ghost" href="https://www.ssgmce.ac.in" target="_blank" rel="noopener">SSGMCE ↗</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<div class="scroll-spacer"></div>
+
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">TEAM <span>X-TREME</span></div>
+    <div class="footer-links">
+      <a href="https://www.ssgmce.ac.in" target="_blank" rel="noopener">SSGMCE Shegaon</a>
+      <a href="https://blogssgmce.in/" target="_blank" rel="noopener">Blog</a>
+      <a href="https://www.instagram.com/team_xtreme_ssgmce/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.facebook.com/teamxtremessgmce/" target="_blank" rel="noopener">Facebook</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>Student go-kart team · Mechanical / Electrical / Electronics · SSGMCE, Shegaon</span>
+    <span>Built by the team, for the track.</span>
+  </div>
+</footer>
+
+<script src="java.js"></script>
+</body>
+</html>
